@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="ödev2uygulama.KrediHesaplama_sayfasi"
+    Title="Kredi Hesaplama"
+    BackgroundColor="#F3F4FA">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="25"
+            Spacing="18">
+
+            <Label
+                Text="KREDİ HESAPLAMA"
+                FontSize="26"
+                FontAttributes="Bold"
+                TextColor="CornflowerBlue"
+                HorizontalOptions="Center"/>
+
+            
+            <Label
+                Text="Kredi Türü"
+                FontSize="17"
+                FontAttributes="Bold"/>
+
+            <Picker
+                x:Name="pickerKrediTuru"
+                Title="Kredi türünü seçiniz"
+                BackgroundColor="White">
+
+                <Picker.Items>
+                    <x:String>İhtiyaç Kredisi</x:String>
+                    <x:String>Taşıt Kredisi</x:String>
+                    <x:String>Konut Kredisi</x:String>
+                </Picker.Items>
+
+            </Picker>
+
+            <Label
+                Text="Kredi Tutarı (TL)"
+                FontSize="17"
+                FontAttributes="Bold"/>
+
+            <Entry
+                x:Name="txtKrediTutari"
+                Placeholder="Kredi tutarını giriniz"
+                Keyboard="Numeric"
+                BackgroundColor="White"/>
+
+            <Label
+                Text="Yıllık Faiz Oranı (%)"
+                FontSize="17"
+                FontAttributes="Bold"/>
+
+            <Entry
+                x:Name="txtFaizOrani"
+                Placeholder="Faiz oranını giriniz"
+                Keyboard="Numeric"
+                BackgroundColor="White"/>
+
+            <Label
+                Text="Vade (Ay)"
+                FontSize="17"
+                FontAttributes="Bold"/>
+
+            <Slider
+                x:Name="sliderVade"
+                Minimum="1"
+                Maximum="120"
+                Value="12"
+                ValueChanged="sliderVade_ValueChanged"/>
+
+            <Label
+                x:Name="lblVade"
+                Text="Seçilen Vade: 12 Ay"
+                FontSize="16"
+                TextColor="CornflowerBlue"
+                HorizontalOptions="Center"/>
+
+            <Button
+                Text="HESAPLA"
+                BackgroundColor="#5264A5"
+                TextColor="White"
+                CornerRadius="12"
+                FontAttributes="Bold"
+                Clicked="btnHesapla_Clicked"/>
+
+           
+            <Frame
+                BackgroundColor="White"
+                CornerRadius="15"
+                Padding="18"
+                HasShadow="True">
+
+                <VerticalStackLayout Spacing="12">
+
+                    <Label
+                        Text="KREDİ HESAPLAMA SONUCU"
+                        FontSize="18"
+                        FontAttributes="Bold"
+                        TextColor="CornflowerBlue"
+                        HorizontalOptions="Center"/>
+
+                    <Label
+                        x:Name="lblAylikTaksit"
+                        Text="Aylık Taksit: -"
+                        FontSize="17"/>
+
+                    <Label
+                        x:Name="lblToplamOdeme"
+                        Text="Toplam Geri Ödeme: -"
+                        FontSize="17"/>
+
+                    <Label
+                        x:Name="lblSonucMesaji"
+                        Text=""
+                        FontSize="14"
+                        TextColor="Gray"
+                        HorizontalTextAlignment="Center"/>
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="ödev2uygulama.MainPage"
+    Title="Ana Sayfa"
+    BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="25"
+            Spacing="20">
+
+            <Label
+                Text="ÖĞRENCİ UYGULAMASI"
+                FontSize="25"
+                FontAttributes="Bold"
+                TextColor="CornflowerBlue"
+                HorizontalOptions="Center"
+                Margin="0,20,0,10"/>
+
+            <Label
+                Text="Kendi Resminizi Koyun:"
+                FontSize="20"
+                TextColor="#D68B55"/>
+            <Image
+                 Source="profil.jpg"
+                 HeightRequest="250"
+                 WidthRequest="250"
+                 Aspect="AspectFit"
+                 HorizontalOptions="Center"/>
+
+            <Label
+                Text="Ad Soyad: 
+                Esma Özder"
+                FontSize="21"
+                FontAttributes="Bold"
+                TextColor="CornflowerBlue"
+                HorizontalOptions="Center"/>
+
+            <Label
+                Text="Kişisel Hesaplama Uygulamama Hoş Geldiniz!"
+                FontSize="17"
+                TextColor="Gray"
+                HorizontalTextAlignment="Center"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

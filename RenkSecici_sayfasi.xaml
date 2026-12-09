@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="ödev2uygulama.RenkSecici_sayfasi"
+    Title="Renk Seçici"
+    BackgroundColor="White">
+
+    <VerticalStackLayout
+        Padding="25"
+        Spacing="20"
+        VerticalOptions="Center">
+
+        <Label
+            Text="RENK SEÇİCİ"
+            FontSize="25"
+            FontAttributes="Bold"
+            TextColor="LightPink"
+            HorizontalOptions="Center"/>
+
+
+        <Label
+            x:Name="lblKirmizi"
+         Text="Kırmızı Ton"
+         FontSize="30"
+            TextColor="DarkRed"/>
+
+        <Slider
+            x:Name="sliderKirmizi"
+            Minimum="0"
+            Maximum="255"
+            Value="0"
+            ValueChanged="sliderRenk_ValueChanged"
+            />
+
+        <Label
+            x:Name="lblYesil"
+            Text="Yeşil ton"
+            FontSize="30"
+            TextColor="DarkGreen"/>
+
+        <Slider
+            x:Name="sliderYesil"
+            Minimum="0"
+            Maximum="255"
+            Value="0"
+            ValueChanged="sliderRenk_ValueChanged"/>
+
+
+        <Label
+            x:Name="lblMavi"
+            Text="Mavi ton"
+            FontSize="30"
+            TextColor="DarkBlue"/>
+
+        <Slider
+            x:Name="sliderMavi"
+            Minimum="0"
+            Maximum="255"
+            Value="0"
+            ValueChanged="sliderRenk_ValueChanged"/>
+        <Label
+            x:Name="lblHex"
+            Text="#000000"
+            FontSize="24"
+            FontAttributes="Italic"
+            HorizontalOptions="Center"/>
+
+        <Button
+            x:Name="btnKopyala"
+            Text="renk kodunu kopyala"
+            Clicked="btnKopyala_Clicked"/>
+
+      
+
+            <Button
+              x:Name="btnRastgele"
+              Text="Rastgele Renk Oluştur"
+             Clicked="btnRastgele_Clicked"
+              BackgroundColor="CornflowerBlue"
+              TextColor="White"/>
+
+
+
+
+
+
+
+
+
+    </VerticalStackLayout>
+
+</ContentPage>
